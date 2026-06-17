@@ -1,0 +1,65 @@
+{
+  "nav": {
+    "home": "Home",
+    "specs": "Specifiche",
+    "roi": "Calcolatore ROI",
+    "faq": "FAQ",
+    "contact": "Richiesta"
+  },
+  "hero": {
+    "title": "Macchina Industriale Automatica per la Pittura Murale",
+    "subtitle": "Centro globale leader di guida e analisi tecnica per macchine verticali per la pittura murale e stampanti murali 3D.",
+    "cta": "Richiedi un Preventivo",
+    "secondary_cta": "Calcola il ROI"
+  },
+  "specs": {
+    "title": "Specifiche Industriali di Alto Livello",
+    "subtitle": "Progettata per precisione e durabilità su qualsiasi superficie verticale.",
+    "printhead": "Doppie Testine di Stampa Epson",
+    "printhead_desc": "Testine di stampa Epson di grado industriale per altissima risoluzione e velocità.",
+    "ink": "Inchiostro UV Ecologico",
+    "ink_desc": "Inchiostro UV a polimerizzazione istantanea, impermeabile, resistente ai graffi, adatto a qualsiasi materiale.",
+    "track": "Design Modulare del Binario",
+    "track_desc": "Leggero, facile da assemblare, estende altezza e larghezza illimitatamente.",
+    "portability": "Alta Portabilità",
+    "portability_desc": "Si adatta facilmente al bagagliaio di un SUV standard. Montaggio da 1 persona in 15 minuti."
+  },
+  "roi": {
+    "title": "Calcolatore ROI e Profitti",
+    "subtitle": "Calcola quanto velocemente puoi recuperare il tuo investimento.",
+    "charge_price": "Il tuo prezzo per mq ($)",
+    "monthly_area": "Area di stampa mensile stimata (mq)",
+    "daily_profit": "Profitto Giornaliero Stimato",
+    "monthly_profit": "Profitto Mensile Stimato",
+    "ink_cost": "Costo Mensile dell'Inchiostro",
+    "labor_cost": "Costo Operativo Stimato",
+    "roi_time": "Tempo di ROI Stimato (Giorni)",
+    "cta_inquiry": "Ottieni Configurazione Macchina e Prezzo Migliore"
+  },
+  "faq": {
+    "title": "Domande Frequenti",
+    "subtitle": "Tutto quello che devi sapere sulla macchina per la pittura murale 3D.",
+    "q1": "Quanto costa stampare 1 metro quadrato?",
+    "a1": "Il consumo di inchiostro è estremamente basso, in media 10-15 ml per metro quadrato, con un costo di circa $0.50 - $1.00 per mq.",
+    "q2": "Su quali superfici può stampare la macchina automatica per la pittura murale?",
+    "a2": "La nostra tecnologia a inchiostro UV consente di stampare su quasi tutte le superfici verticali: mattoni, cemento, vetro, legno, metallo, intonaco e piastrelle.",
+    "q3": "Quanto tempo ci vuole per configurare la macchina per la pittura murale 3D?",
+    "a3": "La stampante murale verticale opera su un sistema a binario modulare e può essere assemblata da una persona in meno di 15 minuti.",
+    "q4": "Qual è la manutenzione richiesta per le testine di stampa Epson?",
+    "a4": "La macchina è dotata di un sistema di pulizia automatico. La manutenzione ordinaria prevede un controllo giornaliero degli ugelli e la pulizia della stazione di capping per mantenere le testine di stampa ottimali.",
+    "q5": "È facile trasportare il robot per la pittura murale?",
+    "a5": "Sì, il binario verticale può essere piegato o staccato, e il binario è modulare. L'intero sistema si adatta comodamente al bagagliaio di un SUV o furgone standard."
+  },
+  "inquiry": {
+    "title": "Richiedi un Preventivo",
+    "subtitle": "Compila il modulo sottostante per ricevere il nostro ultimo catalogo PDF e i prezzi dettagliati.",
+    "name": "Il tuo Nome",
+    "email": "La tua Email",
+    "whatsapp": "WhatsApp / Telefono",
+    "message": "Messaggio / Dettagli Progetto",
+    "submit": "Invia Richiesta"
+  },
+  "footer": {
+    "rights": "© 2026 Wall Painting Machine Pro. Tutti i diritti riservati."
+  }
+}

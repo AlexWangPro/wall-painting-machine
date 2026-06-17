@@ -1,0 +1,8 @@
+{
+  "name": "Wall Painting Machine Pro",
+  "description": "Global leading guide and technical analysis center for vertical wall painting machines and 3D wall printers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

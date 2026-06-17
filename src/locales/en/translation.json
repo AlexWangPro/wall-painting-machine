@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "home": "Home",
+    "specs": "Specifications",
+    "roi": "ROI Calculator",
+    "faq": "FAQ",
+    "contact": "Inquiry",
+    "guide": "Tech Guide"
+  },
+  "hero": {
+    "title": "Industrial Automatic Wall Painting Machine",
+    "subtitle": "Global leading guide and technical analysis center for vertical wall painting machines and 3D wall printers.",
+    "cta": "Get a Quote",
+    "secondary_cta": "Calculate ROI"
+  },
+  "specs": {
+    "title": "Hardcore Industrial Specifications",
+    "subtitle": "Engineered for precision and durability on any vertical surface.",
+    "printhead": "Epson Dual Printheads",
+    "printhead_desc": "Industrial grade Epson printheads for ultra-high resolution and speed.",
+    "ink": "Environment-Friendly UV Ink",
+    "ink_desc": "Instant curing UV ink, waterproof, scratch-resistant, fits any material.",
+    "track": "Modular Track Design",
+    "track_desc": "Lightweight, easy to assemble, extending height and width limitlessly.",
+    "portability": "High Portability",
+    "portability_desc": "Easily fits into the trunk of a standard SUV. Set up by 1 person in 15 mins."
+  },
+  "roi": {
+    "title": "ROI & Profit Calculator",
+    "subtitle": "Calculate how fast you can recover your investment.",
+    "charge_price": "Your charge per sqm ($)",
+    "monthly_area": "Estimated monthly print area (sqm)",
+    "daily_profit": "Estimated Daily Profit",
+    "monthly_profit": "Estimated Monthly Profit",
+    "ink_cost": "Monthly Ink Cost",
+    "labor_cost": "Estimated Operations Cost",
+    "roi_time": "Estimated ROI Time (Days)",
+    "cta_inquiry": "Get Machine Configuration & Bottom Price"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about the 3D wall painting machine.",
+    "q1": "How much does it cost to print 1 square meter?",
+    "a1": "Ink consumption is extremely low, averaging 10-15ml per square meter, resulting in a cost of roughly $0.50 - $1.00 per sqm.",
+    "q2": "What surfaces can the automatic wall painting machine print on?",
+    "a2": "Our UV ink technology allows printing on almost any vertical surface: brick, concrete, glass, wood, metal, plaster, and tile.",
+    "q3": "How long does the 3D wall painting machine take to set up?",
+    "a3": "The vertical wall printer operates on a modular track system and can be assembled by one person in less than 15 minutes.",
+    "q4": "What is the maintenance required for the Epson printheads?",
+    "a4": "The machine features an automatic cleaning system. Routine maintenance involves a daily nozzle check and wiping the capping station to keep the printheads optimal.",
+    "q5": "Is it easy to transport the wall painting robot?",
+    "a5": "Yes, the vertical rail can be folded or detached, and the track is modular. The entire system fits comfortably in the trunk of a standard SUV or van."
+  },
+  "inquiry": {
+    "title": "Request a Quote",
+    "subtitle": "Fill out the form below to get our latest PDF catalog and detailed pricing.",
+    "name": "Your Name",
+    "email": "Your Email",
+    "whatsapp": "WhatsApp / Phone",
+    "message": "Message / Project Details",
+    "submit": "Send Inquiry"
+  },
+  "footer": {
+    "rights": "© 2026 Wall Painting Machine Pro. All rights reserved."
+  },
+  "features": {
+    "title": "Industrial-Grade Innovations",
+    "subtitle": "Discover the groundbreaking technologies powering our latest VPJet4.0 and wall printing ecosystems.",
+    
+    "vpjet_title": "VPJet4.0 Next-Gen Architecture",
+    "vpjet_desc": "Features an ultra-stable industrial structure, Gigabit tablet remote control, and a dual horizontal driving system (4 wheels & 5 rails gear).",
+    
+    "printhead_title": "7th Gen Micro-Piezo Printhead",
+    "printhead_desc": "Authentic EPSON printheads deliver up to 2400dpi / 16pass ultra-HD resolution.",
+    
+    "uv_title": "Air-Cooled LED UV Curing",
+    "uv_desc": "Double UV lamps provide instant curing on glass, metal, tile, wood, canvas and brick. 80% smaller than water-cooled systems.",
+    
+    "cmykw_title": "CMYK + True White Printing",
+    "cmykw_desc": "Our 5-color system enables vivid murals on any dark background, with independent white ink handling.",
+    
+    "smart_tracking_title": "Ultrasonic Target Tracking",
+    "smart_tracking_desc": "Dual American Banner ultrasonic sensors automatically adapt to curved or uneven walls, maintaining a perfect millimeter-exact print distance.",
+    
+    "recovery_title": "Seamless Power-Cut Recovery",
+    "recovery_desc": "Never worry about sudden power outages or weather interruptions. Precise laser calibration resumes the print exactly where it stopped.",
+    
+    "white_skip_title": "Intelligent White Skip",
+    "white_skip_desc": "Accelerates your workflow significantly. The print head cleverly skips uncolored areas, saving precious print time.",
+    
+    "stitching_title": "Unlimited Stitching (Up to 10m)",
+    "stitching_desc": "With custom extendable vertical poles and smart stitching software, construct massive continuous murals up to 10 meters high.",
+    
+    "ink_alarm_title": "Smart Ink Management",
+    "ink_alarm_desc": "Equipped with a live ink level alarm and 5x 260ml tanks. Includes a dedicated stirrer for the white ink.",
+    
+    "maintenance_title": "Auto-Maintenance System",
+    "maintenance_desc": "Built-in automatic maintenance programs and capping stations protect your printheads during extended vacations.",
+    
+    "floor_printer_title": "Floor Printer Ecosystem",
+    "floor_printer_desc": "Expand your business. The world's first Floor Printer is available for 3D parking spots and premium ground decorations.",
+
+    "software_title": "Pro RIP Software Supported",
+    "software_desc": "Compatible with US PhotoPrint / SAi FlexiPrint RIP for flawless color calibration, spanning across 13 major languages."
+  },
+  "advantages": {
+    "title": "Global Manufacturing Strength",
+    "subtitle": "Built for long-term operational success and backed by world-class engineering support.",
+    "rd_title": "In-House Proprietary R&D",
+    "rd_desc": "We develop our own PCB motherboards and wall printer software, ensuring maximal stability, rapid updates, and zero third-party dependency for over 10 years.",
+    "market_title": "600+ Global Deployments",
+    "market_desc": "Join a thriving network of over 600 established partners worldwide who power their businesses with our wall printing equipment.",
+    "support_title": "Premium Global Support",
+    "support_desc": "1-year warranty with free DHL/FedEx replacement parts. Direct access to fluent English-speaking engineers via instant video calls."
+  }
+}
